@@ -1,263 +1,130 @@
-# 🚀 Customer Relationship Management (CRM) Dashboard in Salesforce
+# Salesforce CRM | Sales Performance & Pipeline Intelligence
 
----
+**Turning CRM data into actionable sales insights through SQL, Excel, and business intelligence.**
 
-# 📌 Project Overview
+## Executive Summary
 
-This project demonstrates the implementation of a complete Customer Relationship Management (CRM) solution using Salesforce Sales Cloud. It simulates how organizations manage customer interactions, sales pipelines, opportunities, accounts, leads, and customer support while enabling data-driven decision-making through reports and dashboards.
+Sales teams generate valuable data across leads, accounts, opportunities, revenue, and customer interactions. However, raw CRM records alone do not provide management with a clear picture of sales effectiveness or pipeline health.
 
-The project combines Salesforce Administration, CRM Analytics, SQL, Excel, and Business Intelligence concepts to build an end-to-end CRM solution.
+This project focuses on transforming Salesforce CRM data into structured business intelligence to help sales and operations teams monitor performance, identify conversion bottlenecks, evaluate revenue trends, and make informed decisions.
 
----
+The analysis follows a business-focused approach: understand the CRM process, define measurable KPIs, validate the underlying data, and translate analytical results into meaningful insights.
 
-# 🎯 Business Problem
+## Business Questions
 
-Organizations often struggle with:
+The analysis is designed to answer five key management questions:
 
-- Poor lead management
-- Lack of visibility into sales performance
-- Inefficient opportunity tracking
-- Customer follow-up delays
-- Limited reporting
-- Inaccurate revenue forecasting
-- Poor customer support tracking
+1. **Lead Effectiveness:** Which lead sources and customer segments generate the strongest conversion outcomes?
+2. **Pipeline Health:** Where are opportunities concentrated, and which sales stages experience the greatest bottlenecks?
+3. **Revenue Performance:** How does revenue vary across industries, regions, and sales representatives?
+4. **Sales Productivity:** Which representatives and segments contribute most to opportunity generation and closures?
+5. **Customer Experience:** What patterns emerge from customer support cases and satisfaction metrics?
 
-This project addresses these challenges using Salesforce CRM.
+## Analytical Framework
 
----
+| Business Area | Analytical Focus | Management Value |
+|---|---|---|
+| Lead Intelligence | Lead sources, qualification, conversion | Improve lead acquisition |
+| Opportunity Analysis | Pipeline stages, win/loss outcomes | Identify sales bottlenecks |
+| Revenue Performance | Revenue trends and opportunity values | Support revenue planning |
+| Sales Productivity | Representative-level performance | Evaluate sales effectiveness |
+| Customer Experience | Case status and satisfaction | Improve customer support |
 
-# 🎯 Project Objectives
+## KPI Framework
 
-- Manage customer leads
-- Track opportunities
-- Monitor sales performance
-- Forecast revenue
-- Improve customer satisfaction
-- Automate business processes
-- Create executive dashboards
-- Generate business reports
+The project uses business performance indicators to evaluate CRM operations.
 
----
+| KPI | Definition |
+|---|---|
+| Lead Conversion Rate | Converted leads / Total leads × 100 |
+| Opportunity Win Rate | Won opportunities / Closed opportunities × 100 |
+| Total Pipeline Value | Sum of values of open opportunities |
+| Closed Revenue | Sum of values of won opportunities |
+| Average Deal Size | Closed revenue / Number of won opportunities |
+| Open Case Volume | Number of unresolved customer cases |
 
-# 🛠️ Technologies Used
+*Final KPI calculations should be validated against the available dataset and its field definitions.*
 
-- Salesforce Sales Cloud
-- Salesforce Reports
-- Salesforce Dashboards
-- Salesforce Flow
+## Data Analysis & Reporting
+
+### SQL — Business Data Analysis
+- Structure and query CRM datasets.
+- Analyze lead and opportunity performance.
+- Aggregate revenue across business dimensions.
+- Identify missing, duplicate, and inconsistent records.
+- Prepare reporting datasets for visualization.
+
+### Excel — Data Validation & Exploration
+- Organize and inspect CRM records.
+- Validate calculations and reporting outputs.
+- Perform exploratory analysis.
+- Compare aggregated results.
+
+### Business Intelligence — Dashboard Reporting
+The planned reporting layer will consolidate the analysis into management-focused views covering:
+
+- Lead conversion and acquisition performance.
+- Opportunity pipeline distribution.
+- Revenue and sales trends.
+- Sales representative performance.
+- Customer support indicators.
+
+## Data Quality & Validation
+
+Reliable reporting depends on reliable source data. The analysis considers:
+
+- Missing customer and opportunity identifiers.
+- Duplicate CRM records.
+- Invalid or inconsistent status values.
+- Missing revenue and date fields.
+- Reconciliation of SQL results against spreadsheet reports.
+
+## Business Value
+
+The intended outcome is a reporting framework that helps management:
+
+- Identify underperforming lead sources.
+- Understand opportunity conversion challenges.
+- Monitor pipeline and revenue performance.
+- Evaluate sales productivity.
+- Improve customer support visibility.
+- Make decisions using consistent business metrics.
+
+## Repository Structure
+
+Update this structure to reflect the actual files included in the repository.
+
+```text
+Salesforce-CRM-Analytics/
+├── SQL/
+├── Excel/
+├── Dashboard/
+├── Documentation/
+├── .gitignore
+└── README.md
+```
+
+## Technology
+
+- Salesforce CRM data concepts
 - SQL
 - Microsoft Excel
-- Power BI
-- CRM Analytics
+- Power BI / Business Intelligence (as implemented)
+
+## Project Scope & Development
+
+This repository uses a public Salesforce CRM dashboard project as a reference. The analysis, modifications, and additional reporting developed for this portfolio should be distinguished from the original reference materials.
+
+Future enhancements may include interactive Power BI reporting, automated data-quality checks, additional sales segmentation, and advanced revenue forecasting.
+
+## References
+
+- [Original CRM Dashboard Reference](https://github.com/tanvijuvvadi/salesforce-crm-dashboard)
+- [Salesforce Developer Documentation](https://developer.salesforce.com/docs)
+- [Microsoft Power BI Documentation](https://learn.microsoft.com/en-us/power-bi/)
 
 ---
 
-# 📂 Project Structure
+**Author:** Shreeja Gudiseva
 
-
-Salesforce-CRM-Dashboard/
-│
-├── Dataset/
-│   ├── CRM_Dataset.xlsx
-│
-├── SQL/
-│   ├── Create_Database.sql
-│   ├── Create_Table.sql
-│   ├── Insert_Data.sql
-│   ├── CRM_Queries.sql
-│
-├── Salesforce/
-│   ├── Objects.pdf
-│   ├── Validation_Rules.pdf
-│   ├── Flow_Automation.pdf
-│
-├── Reports/
-│   ├── Lead_Report.pdf
-│   ├── Opportunity_Report.pdf
-│   ├── Revenue_Report.pdf
-│   ├── Sales_Report.pdf
-│
-├── Dashboard/
-│   ├── Executive_Dashboard.png
-│   ├── Sales_Dashboard.png
-│   ├── Pipeline_Dashboard.png
-│
-├── Documentation/
-│   ├── Project_Report.pdf
-│
-└── README.md
-
-
-
-# 📊 CRM Dataset
-
-The project contains a realistic CRM dataset with over 120 records.
-
-### Dataset Fields
-
-- Lead ID
-- Lead Name
-- Company Name
-- Industry
-- Country
-- State
-- City
-- Lead Source
-- Lead Status
-- Contact Name
-- Email
-- Phone Number
-- Account Name
-- Opportunity Name
-- Opportunity Stage
-- Expected Revenue
-- Probability
-- Close Date
-- Sales Representative
-- Account Type
-- Customer Priority
-- Customer Satisfaction Score
-- Case Status
-- Last Activity Date
-
----
-
-# 🗄️ Salesforce Objects
-
-- Leads
-- Accounts
-- Contacts
-- Opportunities
-- Cases
-- Tasks
-- Campaigns
-- Reports
-- Dashboards
-
----
-
-# 📈 Reports Created
-
-- Lead Report
-- Opportunity Report
-- Sales Performance Report
-- Revenue Report
-- Customer Satisfaction Report
-- Pipeline Report
-- Activity Report
-- Case Management Report
-
----
-
-# 📊 Dashboards Created
-
-### Executive CRM Dashboard
-
-Displays key business KPIs including total leads, revenue, opportunities, and customer satisfaction.
-
-### Sales Dashboard
-
-Analyzes sales representative performance and revenue.
-
-### Pipeline Dashboard
-
-Tracks opportunities across different sales stages.
-
-### Revenue Dashboard
-
-Visualizes revenue trends and revenue by industry.
-
-### Customer Dashboard
-
-Shows customer satisfaction scores and priority customers.
-
-### Support Dashboard
-
-Monitors open cases, closed cases, and case resolution performance.
-
----
-
-# 📌 CRM KPIs
-
-- Total Leads
-- Qualified Leads
-- Converted Leads
-- Lead Conversion Rate
-- Total Opportunities
-- Won Opportunities
-- Lost Opportunities
-- Win Rate
-- Sales Pipeline Value
-- Revenue Forecast
-- Customer Satisfaction Score
-- Open Cases
-- Closed Cases
-
----
-
-# 💡 Business Insights
-
-- Website generated the highest number of leads.
-- IT industry contributed the highest revenue.
-- High-priority customers achieved better satisfaction scores.
-- Closed Won opportunities generated maximum revenue.
-- Sales representatives' performance can be compared using CRM KPIs.
-- Pipeline analysis helps identify sales bottlenecks.
-
----
-
-# ⚙️ Salesforce Features Implemented
-
-✔ Standard Objects
-
-✔ Custom Fields
-
-✔ Validation Rules
-
-✔ Formula Fields
-
-✔ Reports
-
-✔ Dashboards
-
-✔ Flow Automation
-
-✔ Record Types
-
-✔ Page Layouts
-
-✔ Relationships
-
----
-
-# 📈 SQL Analysis
-
-The SQL implementation includes:
-
-- Database Creation
-- Table Creation
-- Data Insertion
-- Aggregate Queries
-- KPI Queries
-- Revenue Analysis
-- Sales Performance Analysis
-- Customer Insights
-
-
-# 🎯 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Salesforce Administration
-- CRM Process Design
-- Business Analysis
-- SQL Querying
-- Dashboard Development
-- Business Intelligence
-- Sales Analytics
-- CRM Reporting
-- Workflow Automation
-
----
-
-⭐ If you found this project useful, consider starring this repository!
+**Focus:** CRM Analytics | Sales Operations | SQL | Business Intelligence
