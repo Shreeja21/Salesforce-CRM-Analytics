@@ -119,7 +119,6 @@ Future enhancements may include interactive Power BI reporting, automated data-q
 
 ## References
 
-- [Original CRM Dashboard Reference](https://github.com/tanvijuvvadi/salesforce-crm-dashboard)
 - [Salesforce Developer Documentation](https://developer.salesforce.com/docs)
 - [Microsoft Power BI Documentation](https://learn.microsoft.com/en-us/power-bi/)
 
